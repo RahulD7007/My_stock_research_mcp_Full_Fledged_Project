@@ -119,7 +119,7 @@ client = chromadb.PersistentClient(
     path=str(CHROMA_DB_PATH)
 )
 
-narrative_collection = client.get_collection(
+narrative_collection = client.get_or_create_collection(
     name="stock_research_documents"
 )
 
